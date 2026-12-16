@@ -12,7 +12,7 @@ export default function StructuredData() {
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Your Street Address",
+      "streetAddress": "Jaypee Kosmos, Sector 134",
       "addressLocality": "Noida",
       "addressRegion": "Uttar Pradesh",
       "postalCode": "201301",

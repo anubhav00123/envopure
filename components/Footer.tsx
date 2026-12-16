@@ -111,7 +111,7 @@ export default function Footer() {
                   <MapPin size={20} />
                 </div>
                 <span className="text-sm text-gray-600 font-medium">
-                  123 Clean Way, Sector 45, <br /> Noida, UP 201301
+                  Jaypee Kosmos, Sector 134, <br /> Noida
                 </span>
               </li>
               <li className="flex items-center gap-4">
