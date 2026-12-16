@@ -7,11 +7,11 @@ export default function Hero() {
       {/* IMPROVED BACKGROUND: Full coverage on mobile, Split on Desktop */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/bg/3.jpg"
+          src="/images/new/IMG_7211.PNG"
           alt="Clean modern home"
           fill
           priority
-          className="object-cover object-[center_right] lg:object-center"
+          className="object-cover object-[70%_35%] lg:object-[68%_35%]"
         />
         {/* Mobile: Bottom-to-Top Gradient (Darker text protection) */}
         <div className="absolute inset-0 bg-gradient-to-t from-white via-white/80 to-white/20 lg:hidden" />
@@ -65,6 +65,9 @@ export default function Hero() {
               <a href="tel:+919318397840" className="text-2xl font-black text-gray-900 hover:text-green-600 transition-colors">
                 +91 93183 97840
               </a>
+              <a href="tel:+919557711995" className="text-2xl font-black text-gray-900 hover:text-green-600 transition-colors">
+                +91 95577 11995
+              </a>
             </div>
           </div>
         </div>
@@ -82,4 +85,4 @@ export default function Hero() {
       </div>
     </section>
   );
-} 
+}

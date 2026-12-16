@@ -18,6 +18,11 @@ export const metadata: Metadata = {
     "trusted exterminator noida",
     "eco friendly pest management",
     "professional pest experts",
+    "pest control in Noida",
+    "best pest control company in Greater Noida",
+    "pest control Greater Noida West",
+    "safe pest control for kids and pets",
+    "herbal pest control",
   ],
   alternates: {
     canonical: "https://www.envopure.in/about",
@@ -31,7 +36,7 @@ const page = () => {
       <BreadcrumbBanner
         title="About Us"
         currentPage="About"
-        bgImage="/images/bg/2.jpg"
+        bgImage="/images/new/IMG_7216.PNG"
       />
       <About/>
       <Features />

@@ -8,7 +8,7 @@ export default function Contact() {
         {/* LEFT IMAGE */}
         <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-lg">
           <Image
-            src="/images/bg/4.jpg" // Replace with your image path
+            src="/images/new/IMG_7214.PNG" // Replace with your image path
             alt="Pest control consultation"
             fill
             className="object-cover"

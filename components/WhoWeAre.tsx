@@ -43,7 +43,7 @@ export default function WhoWeAre() {
 
           <div className="relative group rounded-3xl overflow-hidden shadow-2xl">
             <Image
-              src="/images/bg/1.jpg"
+              src="/images/new/IMG_7215.PNG"
               alt="Pest Control Services"
               width={700}
               height={500}

@@ -11,14 +11,14 @@ const mainServices = [
   {
     title: "Residential Pest Control",
     icon: Home,
-    image: "/images/services/residential.jpg",
+    image: "/images/new/IMG_7213.PNG",
     desc: "Complete protection for your family. We target cockroaches, ants, termites, and bed bugs using 100% safe, odorless treatments.",
     points: ["Pet & Child Safe", "Kitchen Sanitation", "Year-round Protection"],
   },
   {
     title: "Commercial Pest Control",
     icon: Building2,
-    image: "/images/services/commercial.jpg",
+    image: "/images/new/IMG_7214.PNG",
     desc: "Discreet and effective solutions for offices, restaurants, and warehouses. We ensure your business meets all health and safety regulations.",
     points: [
       "Discreet Service",
@@ -29,7 +29,7 @@ const mainServices = [
   {
     title: "Industrial Pest Control",
     icon: Factory,
-    image: "/images/services/pest.jpg",
+    image: "/images/new/IMG_7215.PNG",
     desc: "Heavy-duty pest management for large-scale manufacturing units and food processing plants, focusing on zero-tolerance sanitation standards.",
     points: [
       "HACCP Compliance",
@@ -72,7 +72,7 @@ const MainServices = () => {
                       alt={service.title}
                       width={600}
                       height={400}
-                      className="object-cover w-full h-[400px]"
+                      className="object-cover object-[70%_25%] w-full h-[400px]"
                     />
                   </div>
                 </div>

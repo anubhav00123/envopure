@@ -12,7 +12,7 @@ export default function About() {
         <div className="relative group hidden lg:block">
           <div className="relative rounded-2xl overflow-hidden shadow-2xl z-10">
             <Image
-              src="/images/people.jpg"
+              src="/images/new/IMG_7216.PNG"
               alt="Pest control service"
               width={600}
               height={700}
@@ -23,7 +23,7 @@ export default function About() {
 
           {/* Floating Experience Card */}
           <div className="absolute -top-6 -right-6 bg-green-600 text-white p-6 rounded-2xl shadow-xl z-20 text-center">
-            <p className="text-3xl font-bold">5000+</p>
+            <p className="text-3xl font-bold">2000+</p>
             <p className="text-xs uppercase tracking-wider opacity-90">
               Homes Protected
             </p>
@@ -46,7 +46,7 @@ export default function About() {
             </div>
             <div className="border-l pl-5 border-slate-200">
               <p className="text-2xl font-black text-slate-900 leading-none">
-                1000+
+                2000+
               </p>
               <p className="text-xs font-medium text-slate-500 uppercase tracking-tighter">
                 Happy Clients
@@ -72,7 +72,7 @@ export default function About() {
           <div className="flex flex-col md:flex-row gap-8 items-start mb-10">
             <div className="shrink-0 relative">
               <Image
-                src="/images/man.jpg"
+                src="/images/new/IMG_7213.PNG"
                 alt="Professional technician"
                 width={200}
                 height={160}
@@ -110,10 +110,7 @@ export default function About() {
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
 
-            <a
-              href="tel:+919318397840"
-              className="group flex items-center gap-4 transition-all duration-300"
-            >
+            <div className="group flex items-center gap-4 transition-all duration-300">
               <div className="relative">
                 <div className="absolute inset-0 bg-green-500/20 rounded-full animate-ping" />
                 <div className="relative w-12 h-12 bg-white border border-gray-100 shadow-sm rounded-full flex items-center justify-center text-green-600 group-hover:bg-green-600 group-hover:text-white transition-all duration-300">
@@ -129,11 +126,17 @@ export default function About() {
                 <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest leading-none mb-1">
                   Call Us Today
                 </span>
-                <span className="text-lg font-black text-gray-900 group-hover:text-green-600 transition-colors leading-none">
+                <a href="tel:+919318397840" className="text-lg font-black text-gray-900 hover:text-green-600 transition-colors">
                   +91-9318397840
-                </span>
+                </a>
+                <a
+                  href="tel:+919557711995"
+                  className="text-lg font-black text-gray-900 hover:text-green-600 transition-colors"
+                >
+                  +91-9557711995
+                </a>
               </div>
-            </a>
+            </div>
           </div>
         </div>
       </div>

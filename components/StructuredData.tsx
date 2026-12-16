@@ -8,7 +8,7 @@ export default function StructuredData() {
     "image": "https://www.envopure.in/images/logo.jpeg",
     "@id": "https://www.envopure.in",
     "url": "https://www.envopure.in",
-    "telephone": "+91-9318397840",
+    "telephone": ["+91-9318397840", "+91-9557711995"],
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",

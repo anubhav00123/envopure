@@ -44,21 +44,23 @@ const CTA = () => {
             {/* ACTION BUTTONS */}
             <div className="lg:w-2/5 w-full flex flex-col gap-4">
               {/* CALL BUTTON */}
-              <a 
-                href="tel:+919318397840" 
-                className="group w-full bg-white text-gray-900 px-8 py-5 rounded-2xl font-black flex items-center justify-between hover:bg-green-500 hover:text-white transition-all duration-300 shadow-xl"
-              >
+              <div className="w-full bg-white text-gray-900 px-8 py-5 rounded-2xl font-black flex items-center justify-between shadow-xl">
                 <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 bg-green-100 text-green-600 rounded-xl flex items-center justify-center group-hover:bg-white/20 group-hover:text-white transition-colors">
+                  <div className="w-10 h-10 bg-green-100 text-green-600 rounded-xl flex items-center justify-center">
                     <PhoneCall size={20} />
                   </div>
                   <div className="flex flex-col items-start">
-                    <span className="text-[10px] uppercase tracking-widest text-gray-400 group-hover:text-white/80 transition-colors">Call Support</span>
-                    <span className="text-lg md:text-xl">+91 9318397840</span>
+                    <span className="text-[10px] uppercase tracking-widest text-gray-400">Call Support</span>
+                    <a href="tel:+919318397840" className="text-lg md:text-xl hover:text-green-600 transition-colors">
+                      +91 9318397840
+                    </a>
+                    <a href="tel:+919557711995" className="text-lg md:text-xl hover:text-green-600 transition-colors">
+                      +91 9557711995
+                    </a>
                   </div>
                 </div>
-                <ArrowRight className="opacity-0 group-hover:opacity-100 transition-all group-hover:translate-x-1" />
-              </a>
+                <ArrowRight className="text-gray-300" />
+              </div>
 
               {/* WHATSAPP BUTTON */}
               <a 

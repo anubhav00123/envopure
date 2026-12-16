@@ -19,6 +19,21 @@ export const metadata: Metadata = {
     "cockroach pest control",
     "commercial pest control noida",
     "residential pest control",
+    "pest control in Noida",
+    "termite control Noida",
+    "bed bug treatment Noida",
+    "cockroach control Noida",
+    "free pest inspection Noida",
+    "mosquito control Noida",
+    "office pest control Noida",
+    "odourless pest control",
+    "pest control cost in Noida",
+    "society pest control Greater Noida",
+    "pest control Greater Noida West",
+    "same-day pest control Noida",
+    "annual pest control contract",
+    "pest control Sector 62 Noida",
+    "herbal pest control",
   ],
   alternates: {
     canonical: "https://www.envopure.in/services",
@@ -32,7 +47,7 @@ export default function ServicesPage() {
       <BreadcrumbBanner
         title="Our Services"
         currentPage="Services"
-        bgImage="/images/bg/1.jpg"
+        bgImage="/images/new/IMG_7215.PNG"
       />
       <MainServices />
       <ServiceGrid />

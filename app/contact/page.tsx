@@ -14,6 +14,12 @@ export const metadata: Metadata = {
     "envopure contact number",
     "emergency pest control noida",
     "termite inspection booking",
+    "pest control in Noida",
+    "free pest inspection Noida",
+    "same-day pest control Noida",
+    "pest control near me",
+    "pest control Sector 62 Noida",
+    "pest control Greater Noida West",
   ],
   alternates: {
     canonical: "https://www.envopure.in/contact",

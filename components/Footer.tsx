@@ -118,12 +118,20 @@ export default function Footer() {
                 <div className="w-10 h-10 bg-green-50 rounded-lg flex items-center justify-center shrink-0 text-green-600">
                   <Phone size={20} />
                 </div>
-                <a
-                  href="tel:+919318397840"
-                  className="text-sm text-gray-900 font-bold hover:text-green-600 transition-colors"
-                >
-                  +91 9318397840
-                </a>
+                <div className="flex flex-col gap-1">
+                  <a
+                    href="tel:+919318397840"
+                    className="text-sm text-gray-900 font-bold hover:text-green-600 transition-colors"
+                  >
+                    +91 9318397840
+                  </a>
+                  <a
+                    href="tel:+919557711995"
+                    className="text-sm text-gray-900 font-bold hover:text-green-600 transition-colors"
+                  >
+                    +91 9557711995
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-4">
                 <div className="w-10 h-10 bg-green-50 rounded-lg flex items-center justify-center shrink-0 text-green-600">

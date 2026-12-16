@@ -39,6 +39,12 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                 >
                   +91 9318397840
                 </a>
+                <a
+                  href="tel:+919557711995"
+                  className="block text-lg font-black text-gray-800 hover:text-green-600 transition-colors"
+                >
+                  +91 9557711995
+                </a>
               </div>
             </div>
 

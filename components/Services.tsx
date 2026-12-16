@@ -31,19 +31,19 @@ const services = [
     icon: Trash2,
     title: "Rodent Control",
     desc: "Strategic exclusion and humane removal techniques to keep rats and mice out of your home.",
-  },
-  {
-    icon: TreeDeciduous,
-    title: "Wood Borer Control",
-    desc: "In-depth timber injections and preservative treatments to stop wood-destroying beetles in their tracks.",
-  },
+  }
+  // {
+  //   icon: TreeDeciduous,
+  //   title: "Wood Borer Control",
+  //   desc: "In-depth timber injections and preservative treatments to stop wood-destroying beetles in their tracks.",
+  // },
 
 
-  {
-    icon: Zap,
-    title: "Bee Control",
-    desc: "Safe hive relocation and nest removal services focused on protecting both your home and the environment.",
-  },
+  // {
+  //   icon: Zap,
+  //   title: "Bee Control",
+  //   desc: "Safe hive relocation and nest removal services focused on protecting both your home and the environment.",
+  // },
 ];
 
 export default function Services() {

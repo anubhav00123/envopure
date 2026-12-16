@@ -103,9 +103,15 @@ export default function Navbar() {
             </p>
             <a
               href="tel:+919318397840"
-              className="text-xl font-black text-green-600"
+              className="block text-xl font-black text-green-600"
             >
               +91 9318397840
+            </a>
+            <a
+              href="tel:+919557711995"
+              className="block text-xl font-black text-green-600 mt-2"
+            >
+              +91 9557711995
             </a>
           </div>
         </div>
