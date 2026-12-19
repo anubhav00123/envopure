@@ -1,4 +1,8 @@
+"use client";
+
+import { FormEvent, useState } from "react";
 import { Phone, Mail, MessageSquare, Send } from "lucide-react";
+import { trackConversion } from "@/lib/analytics";
 
 type ContactUsPageProps = {
   titleAs?: "h1" | "h2";
@@ -6,6 +10,40 @@ type ContactUsPageProps = {
 
 export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
   const TitleTag = titleAs;
+  const [name, setName] = useState("");
+  const [phone, setPhone] = useState("");
+  const [service, setService] = useState("Cockroach Control");
+  const [message, setMessage] = useState("");
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    try {
+      await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, phone, service, message }),
+      });
+    } catch {
+      // Keep WhatsApp as the fallback when the webhook is unavailable.
+    }
+
+    const enquiry = [
+      "Hello Envopure,",
+      "",
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      `Service: ${service}`,
+      `Message: ${message || "Not provided"}`,
+    ].join("\n");
+
+    trackConversion("form_submit", service);
+    window.open(
+      `https://wa.me/919318397840?text=${encodeURIComponent(enquiry)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+  };
 
   return (
     <section className="bg-white py-24 px-6 overflow-hidden">
@@ -35,12 +73,14 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                 </h4>
                 <a
                   href="tel:+919318397840"
+                  onClick={() => trackConversion("phone_call_click", "9318397840")}
                   className="text-lg font-black text-gray-800 hover:text-green-600 transition-colors"
                 >
                   +91 9318397840
                 </a>
                 <a
                   href="tel:+919557711995"
+                  onClick={() => trackConversion("phone_call_click", "9557711995")}
                   className="block text-lg font-black text-gray-800 hover:text-green-600 transition-colors"
                 >
                   +91 9557711995
@@ -76,6 +116,7 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                 </p>
                 <a
                   href="https://wa.me/9318397840"
+                  onClick={() => trackConversion("whatsapp_click", "contact_section")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-block bg-white text-green-600 px-6 py-3 rounded-xl font-black text-[10px] uppercase tracking-widest hover:bg-gray-100 transition-colors"
@@ -88,13 +129,17 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
 
           {/* RIGHT: CONTACT FORM (8 Cols) */}
           <div className="lg:col-span-8 bg-white rounded-[2.5rem] p-8 md:p-10 border border-gray-100 shadow-[0_20px_50px_-15px_rgba(0,0,0,0.04)]">
-            <form className="grid md:grid-cols-2 gap-5">
+            <form className="grid md:grid-cols-2 gap-5" onSubmit={handleSubmit}>
               <div className="space-y-2">
                 <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest ml-2">
                   Full Name
                 </label>
                 <input
                   type="text"
+                  name="name"
+                  required
+                  value={name}
+                  onChange={(event) => setName(event.target.value)}
                   placeholder="e.g. Rahul Sharma"
                   className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 text-sm focus:border-green-500 focus:bg-white outline-none transition-all"
                 />
@@ -106,6 +151,10 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                 </label>
                 <input
                   type="tel"
+                  name="phone"
+                  required
+                  value={phone}
+                  onChange={(event) => setPhone(event.target.value)}
                   placeholder="+91 00000 00000"
                   className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 text-sm focus:border-green-500 focus:bg-white outline-none transition-all"
                 />
@@ -115,7 +164,12 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                 <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest ml-2">
                   Service Needed
                 </label>
-                <select className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 text-sm focus:border-green-500 focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                <select
+                  name="service"
+                  value={service}
+                  onChange={(event) => setService(event.target.value)}
+                  className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 text-sm focus:border-green-500 focus:bg-white outline-none transition-all appearance-none cursor-pointer"
+                >
                   <option>Cockroach Control</option>
                   <option>Termite Control</option>
                   <option>Mosquito Control</option>
@@ -128,7 +182,10 @@ export default function ContactUsPage({ titleAs = "h2" }: ContactUsPageProps) {
                   Message
                 </label>
                 <textarea
+                  name="message"
                   rows={3}
+                  value={message}
+                  onChange={(event) => setMessage(event.target.value)}
                   placeholder="Briefly describe your issue..."
                   className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 text-sm focus:border-green-500 focus:bg-white outline-none transition-all resize-none"
                 />
